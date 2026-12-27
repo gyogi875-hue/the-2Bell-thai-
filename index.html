@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111"><title>The 2Bell thai | Digital Menu</title><style>
+*{box-sizing:border-box}body{margin:0;background:#101010;color:#fff;font-family:Arial,sans-serif}header{text-align:center;padding:28px 12px;background:radial-gradient(ellipse at top,#40351b,#101010 70%);border-bottom:2px solid #e8bd48}.brand{font: bold clamp(34px,8vw,54px) Georgia,serif;color:#70c43c}.brand b{color:#70c43c}.brand .two{color:#f28c28}.brand .bell{color:#70c43c}.brand i{color:#e13b42;font-style:normal}.tag{color:#f1e3b5;letter-spacing:2px;font-size:12px;margin-top:8px}nav{position:sticky;top:0;z-index:3;background:#171717;display:flex;gap:8px;overflow:auto;padding:10px}nav a{white-space:nowrap;color:white;text-decoration:none;background:#292929;border:1px solid #66552b;border-radius:20px;padding:8px 12px;font-size:13px}main{max-width:900px;margin:auto;padding:14px}section{margin:22px 0;scroll-margin-top:60px}h2{font-size:21px;margin:0 0 12px;padding:10px 13px;border-left:5px solid #249345;background:linear-gradient(90deg,#244b20,#222 80%);color:#ffe07a;border-radius:5px}h2.red{border-left-color:#d52d35;background:linear-gradient(90deg,#5a2023,#222 80%)}h3{color:#f2d77d;font-size:16px;margin:16px 0 8px}.items{background:#1c1c1c;border:1px solid #51462b;border-radius:9px;overflow:hidden}.item{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border-bottom:1px solid #353535;align-items:flex-start}.item:last-child{border:0}.name{font-size:14px;line-height:1.35}.price{font-weight:bold;color:#ffdc76;text-align:right;white-space:nowrap;font-size:14px}.legend{font-size:12px;color:#ddd;margin:8px 2px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 5px 0 12px}.veg{background:#21b34b}.nonveg{background:#e53943}.photo{margin:12px 0;border:1px solid #594a2a;border-radius:10px;overflow:hidden}.photo img{width:100%;display:block;height:auto}.note{background:#202020;padding:12px;border-radius:8px;color:#ddd;font-size:12px;line-height:1.5}footer{text-align:center;color:#aaa;padding:22px;border-top:1px solid #51462b;font-size:12px}@media(min-width:650px){main{padding:22px}.item{padding:13px 17px}.name,.price{font-size:15px}}
+
+.order-add{border:1px solid #b8953d;background:#2a2518;color:#ffe08a;border-radius:18px;padding:7px 12px;font-weight:700;font-size:12px;white-space:nowrap}
+.item{align-items:center}
+.item-main{display:flex;justify-content:space-between;align-items:center;gap:12px;flex:1;min-width:0}
+.order-bar{position:fixed;z-index:8;bottom:12px;left:12px;right:12px;max-width:560px;margin:auto;background:#e8bd48;color:#171717;border:0;border-radius:30px;padding:14px 18px;font-weight:800;font-size:15px;box-shadow:0 5px 24px #0009;display:flex;justify-content:space-between;align-items:center}
+.order-panel{position:fixed;inset:0;background:#000b;z-index:20;display:none;align-items:flex-end;justify-content:center;padding:12px}
+.order-panel.open{display:flex}
+.order-card{width:100%;max-width:560px;max-height:92vh;overflow:auto;background:#181818;border:1px solid #806a34;border-radius:18px;padding:18px;color:#fff}
+.order-card h2{margin-bottom:12px}
+.order-card label{display:block;color:#f2d77d;font-size:13px;margin:12px 0 5px}
+.order-card input,.order-card select,.order-card textarea{width:100%;padding:12px;border:1px solid #62532f;border-radius:9px;background:#242424;color:#fff;font-size:15px}
+.order-card textarea{min-height:70px;resize:vertical}
+.order-actions{display:flex;gap:10px;margin-top:14px}
+.order-actions button{flex:1;border:0;border-radius:10px;padding:13px;font-weight:800}
+.send-order{background:#1e9b50;color:#fff}.close-order{background:#393939;color:#fff}
+.cart-list{background:#242424;border-radius:10px;padding:10px;margin:10px 0;max-height:180px;overflow:auto}
+.cart-row{padding:8px 0;border-bottom:1px solid #444;font-size:13px;display:flex;justify-content:space-between;gap:8px}
+.cart-row:last-child{border:0}
+.cart-row button{background:transparent;color:#ff9b9b;border:0;font-size:18px}
+body{padding-bottom:75px}
+@media(min-width:650px){.order-panel{align-items:center}.order-card{max-height:85vh}}
+
+</style></head><body><header><div class="brand"><b>the</b> <span class="two">2</span><span class="bell">Bell</span> <i>thai</i></div><div class="tag">PAN ASIAN • AUTHENTIC • DELICIOUS</div><p>Welcome to our digital menu</p></header><nav><a href="#soup">Soup</a><a href="#starter">Starters</a><a href="#momo">Momo</a><a href="#rice">Rice</a><a href="#bowl">Bowl</a><a href="#noodles">Noodles</a><a href="#healthy">Healthy</a><a href="#sizzler">Sizzler</a><a href="#beverages">Beverages</a><a href="#eggs">Egg Items</a></nav><main><div class="legend"><i class="dot veg"></i>Veg <i class="dot nonveg"></i>Chicken / Non-Veg</div>
+<section id="soup"><h2>Soup</h2><div class="items"><div class="item"><span class="name">Clear Soup</span><b class="price">Veg ₹110 / Chicken ₹120</b></div><div class="item"><span class="name">Manchow Soup</span><b class="price">Veg ₹80 / Chicken ₹90</b></div><div class="item"><span class="name">Lemon Coriander Soup</span><b class="price">Veg ₹110 / Chicken ₹120</b></div><div class="item"><span class="name">Sweet Corn Soup</span><b class="price">Veg ₹110 / Chicken ₹120</b></div><div class="item"><span class="name">Tomato Soup</span><b class="price">Veg ₹120</b></div><div class="item"><span class="name">Authentic Tibetan Thuppa Soup</span><b class="price">Veg ₹120 / Chicken ₹130</b></div></div></section>
+<section id="starter"><h2>Starters</h2><h3>Veg Starter</h3><div class="items"><div class="item"><span class="name">Veg Manchurian Dry Half</span><b class="price">₹100</b></div><div class="item"><span class="name">Authentic Veg Manchurian Dry Full</span><b class="price">₹150</b></div><div class="item"><span class="name">Paneer Chilli Dry</span><b class="price">₹230</b></div><div class="item"><span class="name">Veg Crispy Dry</span><b class="price">₹150</b></div><div class="item"><span class="name">Baby Corn Salt and Pepar</span><b class="price">₹150</b></div><div class="item"><span class="name">Mushroom Chilly Dry</span><b class="price">₹160</b></div><div class="item"><span class="name">Steer Fray Mushroom with Oyster Souce</span><b class="price">₹170</b></div><div class="item"><span class="name">Honey Chilly Crispy Lotus Steam</span><b class="price">₹160</b></div><div class="item"><span class="name">Paneer Kung Pao Dry</span><b class="price">₹230</b></div><div class="item"><span class="name">Veg Spring Roll (9 Pic)</span><b class="price">₹150</b></div></div><h3>Non Veg Starter</h3><div class="items"><div class="item"><span class="name">Chicken Manchurian Dry</span><b class="price">₹180</b></div><div class="item"><span class="name">Chicken Chilly Dry</span><b class="price">₹190</b></div><div class="item"><span class="name">Chicken Kung Pao Dry</span><b class="price">₹190</b></div><div class="item"><span class="name">Chicken Salt &amp; Pepar Dry</span><b class="price">₹190</b></div><div class="item"><span class="name">Chicken Lolipop Dry</span><b class="price">₹120 (4 pcs) / ₹220 (8 pcs)</b></div><div class="item"><span class="name">Chicken Lolipop Masala</span><b class="price">₹140 (4 pcs) / ₹250 (8 pcs)</b></div><div class="item"><span class="name">Chicken Crispy Dry</span><b class="price">₹210</b></div><div class="item"><span class="name">Chicken Spring Roll (9 Pic)</span><b class="price">₹170</b></div></div></section>
+<section id="momo"><h2>Momo</h2><div class="items"><div class="item"><span class="name">Steam Momo</span><b class="price">Veg ₹70 / Chicken ₹80 / Paneer ₹95</b></div><div class="item"><span class="name">Fried Momo</span><b class="price">Veg ₹80 / Chicken ₹90 / Paneer ₹105</b></div><div class="item"><span class="name">Kurkure Momo</span><b class="price">Veg ₹90 / Chicken ₹100 / Paneer ₹115</b></div><div class="item"><span class="name">Pan Fried Momo</span><b class="price">Veg ₹100 / Chicken ₹110 / Paneer ₹125</b></div><div class="item"><span class="name">Peri Peri Momo</span><b class="price">Veg ₹90 / Chicken ₹100 / Paneer ₹115</b></div><div class="item"><span class="name">Chilli Momo</span><b class="price">Veg ₹125 / Chicken ₹135 / Paneer ₹145</b></div><div class="item"><span class="name">Tibetan Jhol Momo</span><b class="price">Veg ₹130 / Chicken ₹140 / Paneer ₹150</b></div></div><p class="note">Mayonnaise is not served here.</p></section>
+<section id="rice"><h2>Rice</h2><h3>Veg Rice — Half / Full</h3><div class="items"><div class="item"><span class="name">Classic Fried Rice</span><b class="price">₹90 / ₹160</b></div><div class="item"><span class="name">Fried Rice with Schezwan Sauce</span><b class="price">₹100 / ₹170</b></div><div class="item"><span class="name">Brunt Garlic Fried Rice</span><b class="price">₹110 / ₹170</b></div><div class="item"><span class="name">Singapore Fried Rice</span><b class="price">₹110 / ₹170</b></div><div class="item"><span class="name">Fried Rice with Brunt Chilly Garlic Sauce</span><b class="price">₹110 / ₹170</b></div><div class="item"><span class="name">Fried Rice with Hot Garlic Sauce</span><b class="price">₹110 / ₹170</b></div><div class="item"><span class="name">Manchurian Fried Rice</span><b class="price">₹130 / ₹230</b></div><div class="item"><span class="name">Triple Schezwan Rice</span><b class="price">₹130 / ₹230</b></div></div><h3>Chicken Rice — Half / Full</h3><div class="items"><div class="item"><span class="name">Classic Fried Rice</span><b class="price">₹100 / ₹180</b></div><div class="item"><span class="name">Fried Rice with Schezwan Sauce</span><b class="price">₹110 / ₹190</b></div><div class="item"><span class="name">Brunt Garlic Fried Rice</span><b class="price">₹120 / ₹200</b></div><div class="item"><span class="name">Singapore Fried Rice</span><b class="price">₹130 / ₹210</b></div><div class="item"><span class="name">Fried Rice with Brunt Chilly Garlic Sauce</span><b class="price">₹120 / ₹200</b></div><div class="item"><span class="name">Fried Rice with Hot Garlic Sauce</span><b class="price">₹120 / ₹200</b></div><div class="item"><span class="name">Manchurian Fried Rice</span><b class="price">₹140 / ₹240</b></div><div class="item"><span class="name">Triple Schezwan Rice</span><b class="price">₹140 / ₹240</b></div></div></section>
+<section id="bowl"><h2>Bowl</h2><div class="items"><div class="item"><span class="name">Fried Rice with Chilly Gravy</span><b class="price">Veg ₹140 / Chicken ₹150</b></div><div class="item"><span class="name">Schezwan Rice with Manchurian Gravy</span><b class="price">Veg ₹140 / Chicken ₹150</b></div><div class="item"><span class="name">Schezwan Noodles with Manchurian Gravy</span><b class="price">Veg ₹140 / Chicken ₹150</b></div><div class="item"><span class="name">Hakka Noodle with Chilly Gravy</span><b class="price">Veg ₹140 / Chicken ₹150</b></div></div></section>
+<section id="noodles"><h2>Noodles</h2><h3>Veg Noodles — Regular Half/Full • Raggi-Millet Half/Full</h3><div class="items"><div class="item"><span class="name">Veg Chawmin</span><b class="price">99/— • 130/—</b></div><div class="item"><span class="name">Veg Hakka Noodles</span><b class="price">90/160 • 130/250</b></div><div class="item"><span class="name">Veg Schezwan Noodles</span><b class="price">100/170 • 140/250</b></div><div class="item"><span class="name">Veg Brunt Garlic Noodle</span><b class="price">110/180 • 140/250</b></div><div class="item"><span class="name">Veg Manchurian Noodle</span><b class="price">130/230 • 140/250</b></div><div class="item"><span class="name">Veg Brunt Chilly Garlic Noodle</span><b class="price">110/180 • 180/250</b></div><div class="item"><span class="name">Veg Hakka Noodle with Hot Garlic Sauce</span><b class="price">— • 230/330</b></div><div class="item"><span class="name">Veg Healthy Possible Noodles</span><b class="price">— • 270/330</b></div><div class="item"><span class="name">Veg Triple Schezwan Noodle</span><b class="price">130/230 • 180/300</b></div><div class="item"><span class="name">Pad Thai Noodles</span><b class="price">—/250</b></div></div><h3>Chicken Noodles — Regular Half/Full • Raggi-Millet Half/Full</h3><div class="items"><div class="item"><span class="name">Chicken Chowmein</span><b class="price">110/190 • 140/—</b></div><div class="item"><span class="name">Chicken Hakka Noodles</span><b class="price">100/180 • 140/250</b></div><div class="item"><span class="name">Chicken Schezwan Noodles</span><b class="price">110/190 • 150/260</b></div><div class="item"><span class="name">Chicken Brunt Garlic Noodle</span><b class="price">120/200 • 150/260</b></div><div class="item"><span class="name">Chicken Manchurian Noodles</span><b class="price">140/240 • 190/350</b></div><div class="item"><span class="name">Chicken Brunt Chilly Garlic Noodles</span><b class="price">120/190 • 190/260</b></div><div class="item"><span class="name">Ch. Hakka Noodles with Hot Garlic Sauce</span><b class="price">120/190 • 190/260</b></div><div class="item"><span class="name">Chicken Healthy Possible Noodles</span><b class="price">150/260 • 150/260</b></div><div class="item"><span class="name">Chicken Triple Schezwan Noodles</span><b class="price">140/240 • 190/350</b></div><div class="item"><span class="name">Chicken Pad Thai Noodles</span><b class="price">—/270</b></div></div></section>
+<section id="healthy"><h2>Healthy</h2><div class="items"><div class="item"><span class="name">Sate Vegetable</span><b class="price">Veg ₹90</b></div><div class="item"><span class="name">Exotic Bun Salted</span><b class="price">Veg ₹190 / Chicken ₹190</b></div><div class="item"><span class="name">Stir Fry Chicken</span><b class="price">Chicken ₹210</b></div></div></section>
+<section id="sizzler"><h2 class="red">Sizzler</h2><div class="items"><div class="item"><span class="name">Regular Sizzler</span><b class="price">Veg ₹250 / Chicken ₹270</b></div><div class="item"><span class="name">Over load sizzler</span><b class="price">Veg ₹290 / Chicken ₹300</b></div><div class="item"><span class="name">Make your favourite sizzler</span><b class="price">Veg ₹300 / Chicken ₹320</b></div></div></section>
+<section id="beverages"><h2>Beverages</h2><div class="items"><div class="item"><span class="name">Fresh Lemon Water</span><b class="price">₹75</b></div><div class="item"><span class="name">Mahakal Badam Thandai</span><b class="price">₹125</b></div><div class="item"><span class="name">Amul Chocolate Cold Coffie</span><b class="price">₹125</b></div><div class="item"><span class="name">Blue Logan</span><b class="price">₹130</b></div><div class="item"><span class="name">Mineral Water Bottle</span><b class="price">₹10/20</b></div><div class="item"><span class="name">Sprit / Thumsup</span><b class="price">₹20</b></div></div></section>
+<section id="eggs"><h2>Egg Items</h2><div class="items"><div class="item"><span class="name">Double Egg Bhurji (2 Pav)</span><b class="price">₹80</b></div><div class="item"><span class="name">Double Egg Omlette (2 Pav)</span><b class="price">₹70</b></div><div class="item"><span class="name">Half Fry (2 Pav)</span><b class="price">₹70</b></div><div class="item"><span class="name">Extra Pav (1 Jodi)</span><b class="price">₹15</b></div></div></section>
+</main><footer>the 2Bell thai • PAN ASIAN • AUTHENTIC • DELICIOUS</footer>
+<button class="order-bar" id="openOrder" type="button"><span>🛒 View Order / WhatsApp</span><span id="cartCount">0 items</span></button>
+<div class="order-panel" id="orderPanel" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+  <div class="order-card">
+    <h2 id="orderTitle">Your Order</h2>
+    <p class="legend">The restaurant will confirm item variants, availability and the final bill on WhatsApp.</p>
+    <div class="cart-list" id="cartList">Your cart is empty. Tap “Add” beside menu items.</div>
+    <label for="customerName">Your name *</label><input id="customerName" autocomplete="name" placeholder="Enter your name">
+    <label for="orderType">Order type *</label><select id="orderType"><option value="Dine-in">Dine-in</option><option value="Takeaway">Takeaway</option><option value="Home delivery">Home delivery (within 3 km; subject to confirmation)</option></select>
+    <label for="address">Delivery address / table number</label><textarea id="address" placeholder="Enter delivery address or table number"></textarea>
+    <label for="student">Student discount</label><select id="student"><option value="No">No student discount</option><option value="Yes - up to ₹300 bill: 7%; above ₹300: 10% (ID to be verified)">I have a student ID (show ID for verification)</option></select>
+    <label for="notes">Special instructions (optional)</label><textarea id="notes" placeholder="Spice preference, allergies, etc."></textarea>
+    <div class="order-actions"><button class="close-order" id="closeOrder" type="button">Continue Menu</button><button class="send-order" id="sendOrder" type="button">Send on WhatsApp</button></div>
+  </div>
+</div>
+<script>
+(function(){
+  const phone = "919156450651";
+  const cart = [];
+  const panel = document.getElementById("orderPanel");
+  const list = document.getElementById("cartList");
+  const count = document.getElementById("cartCount");
+  function render(){
+    count.textContent = cart.reduce((n,x)=>n+x.qty,0) + " items";
+    if(!cart.length){list.textContent="Your cart is empty. Tap “Add” beside menu items.";return;}
+    list.innerHTML="";
+    cart.forEach((item,i)=>{
+      const row=document.createElement("div"); row.className="cart-row";
+      const info=document.createElement("span"); info.textContent=item.name+" × "+item.qty+(item.variant?" — "+item.variant:"");
+      const remove=document.createElement("button"); remove.type="button"; remove.setAttribute("aria-label","Remove "+item.name); remove.textContent="×";
+      remove.onclick=()=>{cart.splice(i,1);render();};
+      row.append(info,remove);list.append(row);
+    });
+  }
+  document.querySelectorAll("main .item").forEach(item=>{
+    const name=item.querySelector(".name")?.textContent.trim();
+    const price=item.querySelector(".price")?.textContent.trim() || "";
+    if(!name)return;
+    const wrap=document.createElement("div");wrap.className="item-main";
+    const nameEl=item.querySelector(".name"), priceEl=item.querySelector(".price");
+    item.insertBefore(wrap,nameEl);wrap.append(nameEl,priceEl);
+    const btn=document.createElement("button");btn.className="order-add";btn.type="button";btn.textContent="＋ Add";
+    btn.addEventListener("click",()=>{
+      const variant=window.prompt("Choose option / variant for "+name+". Listed price: "+price+"\nExample: Veg, Chicken, Paneer, Half or Full. If not applicable, leave blank.","");
+      if(variant===null)return;
+      const qtyText=window.prompt("Quantity for "+name,"1");
+      if(qtyText===null)return;
+      const qty=Math.max(1,Math.min(50,parseInt(qtyText,10)||1));
+      cart.push({name,variant:variant.trim(),qty,listedPrice:price});
+      render();
+    });
+    item.append(btn);
+  });
+  document.getElementById("openOrder").onclick=()=>{render();panel.classList.add("open");};
+  document.getElementById("closeOrder").onclick=()=>panel.classList.remove("open");
+  panel.addEventListener("click",e=>{if(e.target===panel)panel.classList.remove("open");});
+  document.getElementById("sendOrder").onclick=()=>{
+    if(!cart.length){alert("Please add at least one menu item.");return;}
+    const name=document.getElementById("customerName").value.trim();
+    if(!name){alert("Please enter your name.");document.getElementById("customerName").focus();return;}
+    const type=document.getElementById("orderType").value;
+    const address=document.getElementById("address").value.trim();
+    if(type==="Home delivery"&&!address){alert("Please enter your delivery address.");document.getElementById("address").focus();return;}
+    const lines=cart.map((x,i)=>(i+1)+". "+x.name+" | Option: "+(x.variant||"Please confirm")+
+      " | Qty: "+x.qty+" | Listed menu price: "+x.listedPrice);
+    const msg=[
+      "Hello The 2Bell thai! I want to place an order.",
+      "Name: "+name,
+      "Order type: "+type,
+      "Address / Table: "+(address||"Not provided"),
+      "Student ID discount: "+document.getElementById("student").value,
+      "",
+      "ORDER ITEMS:",
+      ...lines,
+      "",
+      "Special instructions: "+(document.getElementById("notes").value.trim()||"None"),
+      "",
+      "Please confirm availability, final price and delivery."
+    ].join("\n");
+    window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(msg),"_blank");
+  };
+  render();
+})();
+</script>
+
+</body></html>
